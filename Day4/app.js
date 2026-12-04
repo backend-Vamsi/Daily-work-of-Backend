@@ -146,3 +146,52 @@ if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
 } else {
   console.log(year + " is NOT a leap year.");
 }
+
+//Check whether a number is divisible by 2, 3 or both.
+let num=8;
+if(num%2==0 && num%3==0){
+    console.log(num,"is divisible by both 2 and 3");
+}else if(num%2==0 || num%3==0){
+    console.log(num,"is divisinle either 2 or 3");
+}else{
+    console.log(num,"is not divisible by either 2 or 3");
+}
+
+//Simple calculator program using switch statement 
+let num1 = 20;
+let num2 = 5;
+let operator = "*"; 
+let result;
+switch (operator) {
+  case "+":
+    result = num1 + num2;
+    console.log(num1 + " + " + num2 + " = " + result);
+    break;
+
+  case "-":
+    result = num1 - num2;
+    console.log(num1 + " - " + num2 + " = " + result);
+    break;
+
+  case "*":
+    result = num1 * num2;
+    console.log(num1 + " * " + num2 + " = " + result);
+    break;
+
+  case "/":
+    if (num2 === 0) {
+      console.log("Error: Cannot divide by zero!");
+    } else {
+      result = num1 / num2;
+      console.log(num1 + " / " + num2 + " = " + result);
+    }
+    break;
+
+  case "%":
+    result = num1 % num2;
+    console.log(num1 + " % " + num2 + " = " + result);
+    break;
+
+  default:
+    console.log("Invalid operator! Please use +, -, *, /, or %.");
+}
