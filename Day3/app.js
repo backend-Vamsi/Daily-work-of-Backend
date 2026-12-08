@@ -56,9 +56,3 @@ console.log(10>=2);
 console.log(20<=50);
 console.log("cat"<"dog");
 console.log("z">"a");
-
-
-
-
-
-
