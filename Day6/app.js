@@ -171,15 +171,18 @@ for(let i2=1;i2<=b;i2++){
     }console.log(row1);
 }console.log("\n");
 
+//Print a pyramid of stars.
+console.log("Print a pyramid of stars.");
 let x=5;
 for (let i3=1;i3<=x;i3++){
     let row = "";
-    for (let s=1;s<=n-i3;s++) {
+    for (let s=1;s<=x-i3;s++){
         row += " ";
     }
-    for (let j2=1;j2<=2*i3-1;j2++){
+    for (let j2=1;j2<=2*i3-1;j2++){ 
         row += "*";
     }
 
     console.log(row);
 }
+console.log("\n");
