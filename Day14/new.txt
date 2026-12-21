@@ -1,0 +1,4 @@
+hello node.js 
+today session is about promises
+promises chaining
+Error handling
