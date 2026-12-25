@@ -11,10 +11,10 @@ function add1(a,b){
 function mult(a,b){
     return a*b;
 }
-module.exports={
+export default {
     name: name,
     age:age,
     greet:greet,
     add1:add1,
     mult:mult
-};
+}

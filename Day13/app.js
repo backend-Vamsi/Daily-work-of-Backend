@@ -39,7 +39,7 @@ console.log("\n");
 
 //Practice importing and exporting multiple functions and variables using CommonJS and ES Modules.
 console.log("Practice importing and exporting multiple functions and variables using CommonJS and ES Modules");
-import common from "./commonUtils.cjs";
+import common from "./commonUtils.js";
 console.log("Name:",common.name);
 console.log("Age:",common.age);
 console.log(common.greet("Vamsi"));

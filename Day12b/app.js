@@ -174,3 +174,4 @@ function createCounter(n){
 }
 const counter=createCounter(3);
 counter();
+console.log("\n");

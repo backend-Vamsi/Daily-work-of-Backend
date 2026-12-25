@@ -55,7 +55,7 @@ async function checkData() {
     let data = await Promise.reject("Server failed"); 
   } catch (err) {
     console.log("Caught async error:", err);
-  }
+  }  
 }
 checkData();
 console.log("\n");
