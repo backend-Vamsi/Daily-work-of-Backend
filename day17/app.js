@@ -1,8 +1,3 @@
-import {add,mul} from "./math.js";
-console.log(add(2,3));
-console.log(mul(5,4));
-console.log("\n");
-
 //built-in Node.js modules (os, path, and fs)
 console.log("built-in Node.js modules (os, path, and fs)");
 import os from "node:os";
